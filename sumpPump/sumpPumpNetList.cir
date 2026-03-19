@@ -1,0 +1,11 @@
+.title KiCad schematic
+.include "C:/Users/hioc2/Documents/sumpPump/sim_modles/1N4148.lib"
+XCR3 Net-_CR3-Pad1_ Net-_CR1-Pad1_ 1N4148
+XCR4 Net-_CR3-Pad1_ Net-_CR2-Pad1_ 1N4148
+XCR1 Net-_CR1-Pad1_ 0 1N4148
+XCR2 Net-_CR2-Pad1_ 0 1N4148
+R2 Net-_CR3-Pad1_ Net-_C1-Pad1_ 910
+R1 0 Net-_C1-Pad1_ 5.1k
+C1 Net-_C1-Pad1_ 0 100N
+V1 Net-_CR1-Pad1_ Net-_CR2-Pad1_ DC 0 SIN( 0 10.85 60 0 0 0 ) AC 0  
+.end
